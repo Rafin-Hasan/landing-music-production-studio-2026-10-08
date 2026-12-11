@@ -17,3 +17,12 @@ npm run preview
 ```
 
 The optimized site is written to `dist/`.
+
+## Features
+
+- **In-House Engineer** — A dedicated engineer for every session.
+- **Analog Gear** — Vintage consoles and outboard gear, mixed with modern tools.
+- **Mixing & Mastering** — Full post-production, done in-house.
+- Fully responsive layout from mobile to desktop
+- Keyboard-accessible navigation, visible focus states and reduced-motion support
+- Email signup with inline confirmation
